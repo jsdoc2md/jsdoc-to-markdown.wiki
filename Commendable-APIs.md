@@ -1,4 +1,4 @@
-Add exemplary API docs to this list!
+Add exemplary APIs to this list!
 
 * [Polymer/hydrolysis](https://github.com/Polymer/hydrolysis)
 * [mhelvens/graph.js](https://github.com/mhelvens/graph.js)
