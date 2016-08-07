@@ -1,9 +1,7 @@
-Feel free to add your own!
+# Exemplary APIS
+Links to generated examples.
 
-* [Polymer/polymer-analyzer](https://github.com/Polymer/polymer-analyzer/blob/master/API.md)
-* [mhelvens/graph.js](https://github.com/mhelvens/graph.js)
-* [alexmingoia/koa-router](https://github.com/alexmingoia/koa-router)
-* [IjzerenHein/famous-map](https://github.com/IjzerenHein/famous-map)
+## Examples
 
 <table>
   <thead>
@@ -19,7 +17,7 @@ Feel free to add your own!
     </tr>
     <tr>
       <td><a href="https://github.com/75lb/command-line-args">command-line-args</a></td>
-      <td>Demonstrates documentation of a <strong><code>@module</code></strong> exporting a single, ES2015 class, the <strong><code>@typicalname</code></strong>, <strong><code>@throws</code></strong> and <strong><code>@alias</code></strong> tags.</td>
+      <td>Demonstrates documentation of a <strong><code>@module</code></strong> exporting a ES2015 class, the <strong><code>@typicalname</code></strong>, <strong><code>@throws</code></strong> and <strong><code>@alias</code></strong> tags.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/75lb/array-tools#api-reference">array-tools</a></td>
@@ -36,3 +34,19 @@ Feel free to add your own!
   </tbody>
 </table>
 
+## In the wild
+
+Feel free to add your own. 
+
+* [EmergingTechnologyAdvisors/node-serialport](https://github.com/EmergingTechnologyAdvisors/node-serialport)
+* [apache/cordova-plugin-camera](https://github.com/apache/cordova-plugin-camera) (customised)
+* [Polymer/polymer-analyzer](https://github.com/Polymer/polymer-analyzer/blob/master/API.md)
+* [Google/eddystone](https://github.com/google/eddystone/tree/master/libraries/javascript/eddystone-advertising)
+* [websockets/ws](https://github.com/websockets/ws/blob/master/doc/ws.md)
+* [noodlefrenzy/node-amqp10](https://github.com/noodlefrenzy/node-amqp10/tree/master/api) (massive, tables, ascii diagrams)
+* [alexmingoia/koa-router](https://github.com/alexmingoia/koa-router)
+* [IjzerenHein/famous-map](https://github.com/IjzerenHein/famous-map)
+* [devicehive/devicehive-javascript](https://github.com/devicehive/devicehive-javascript)
+* [dc-js/dc.js](https://github.com/dc-js/dc.js/blob/develop/web/docs/api-latest.md) (massive)
+* [alexindigo/multibundle-mapper](https://github.com/alexindigo/multibundle-mapper) (use of `--private`)
+* [AndyOGo/gulp-pilot](https://github.com/AndyOGo/gulp-pilot) (uses `@example` captions and custom tags)
