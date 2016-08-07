@@ -1,4 +1,3 @@
-# Exemplary APIS
 Links to generated examples.
 
 ## Examples
@@ -36,14 +35,16 @@ Links to generated examples.
 
 ## In the wild
 
-Feel free to add your own. 
+Feel free to add your own.
 
 * [EmergingTechnologyAdvisors/node-serialport](https://github.com/EmergingTechnologyAdvisors/node-serialport)
 * [apache/cordova-plugin-camera](https://github.com/apache/cordova-plugin-camera) (customised)
 * [Polymer/polymer-analyzer](https://github.com/Polymer/polymer-analyzer/blob/master/API.md)
 * [Google/eddystone](https://github.com/google/eddystone/tree/master/libraries/javascript/eddystone-advertising)
 * [websockets/ws](https://github.com/websockets/ws/blob/master/doc/ws.md)
+* [wikimedia/node-rdkafka](https://github.com/wikimedia/node-rdkafka/blob/master/docs/api.md)
 * [noodlefrenzy/node-amqp10](https://github.com/noodlefrenzy/node-amqp10/tree/master/api) (massive, tables, ascii diagrams)
+* [IBM-Bluemix/gp-js-client](https://github.com/IBM-Bluemix/gp-js-client)
 * [alexmingoia/koa-router](https://github.com/alexmingoia/koa-router)
 * [IjzerenHein/famous-map](https://github.com/IjzerenHein/famous-map)
 * [devicehive/devicehive-javascript](https://github.com/devicehive/devicehive-javascript)
