@@ -1,9 +1,17 @@
-1. Install these modules:
+You will need these modules:
+
+* https://github.com/ctumolosus/jsdoc-babel
+* http://babeljs.io/docs/plugins/preset-es2015/
+* http://babeljs.io/docs/plugins/transform-async-to-generator/
+
+
+1\. Install them:
+
 ```sh
-$ npm i jsdoc-babel babel-preset-es2015 babel-plugin-transform-async-to-generator
+`$ npm i jsdoc-babel babel-preset-es2015 babel-plugin-transform-async-to-generator`
 ```
 
-2. Create this jsdoc config file:
+2\. Create this jsdoc config file:
 ```json
 {
   "plugins": ["node_modules/jsdoc-babel"],
@@ -14,7 +22,7 @@ $ npm i jsdoc-babel babel-preset-es2015 babel-plugin-transform-async-to-generato
 }
 ```
 
-3. Run jsdoc2md like this: (use `--conf` for jsdoc2md@<v2)
+3\. Run jsdoc2md like this: (use `--conf` for jsdoc2md@<v2)
 ```sh
 $ jsdoc2md --configure jsdoc.json lib/your-code.js
 ```
