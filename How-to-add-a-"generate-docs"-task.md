@@ -22,5 +22,5 @@ $ npm run docs
 See [grunt-jsdoc-to-markdown](https://github.com/jsdoc2md/grunt-jsdoc-to-markdown).
 
 ## As a gulp task
-See [gulp-jsdoc-to-markdown](https://github.com/jsdoc2md/gulp-jsdoc-to-markdown).
+See [here](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-gulp).
 
