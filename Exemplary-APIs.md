@@ -1,6 +1,8 @@
 Links to generated examples.
 
-## Examples
+## Generated README Examples
+
+These examples all generate custom README files, passing a handlebars template to `--template`.
 
 <table>
   <thead>
