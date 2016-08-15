@@ -9,7 +9,7 @@ function something () {
 }
 ```
 
-2\. Add `export default` to declare `something` is the exported value - the file is now a module. Given that jsdoc2md only generates markdown for documented identifiers and modules, you must now document the module.
+2\. Add `export default` to declare `something` is the exported value - the file is now a module. Given that jsdoc2md only generates markdown for documented identifiers and modules, you must now use `@module` to document the module.
 
 ```js
 /**
