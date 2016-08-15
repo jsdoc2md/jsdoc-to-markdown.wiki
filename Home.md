@@ -7,7 +7,7 @@ Welcome to the jsdoc-to-markdown wiki!
 1. [Use with Gulp](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-gulp)
 1. [Use with grunt](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/)
 1. [Document `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features-like-async-&-await)
-1. [Document an ES2015 module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-an-ES2015-module)
+1. [Document an ES2015 module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-an-ES2015-module)
 
 ## FAQ
 
