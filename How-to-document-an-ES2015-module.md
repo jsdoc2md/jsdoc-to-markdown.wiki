@@ -1,4 +1,4 @@
-1. Say you have a documented function you'd like to export.
+1\. Say you have a documented function you'd like to export.
 
 ```js
 /**
@@ -9,7 +9,7 @@ function something () {
 }
 ```
 
-2. Add `export default` to declare the function the exported value - the file is now a module. Given that jsdoc2md only generates markdown for documented identifiers and modules, you must now document the module.
+2\. Add `export default` to declare `something` is the exported value - the file is now a module. Given that jsdoc2md only generates markdown for documented identifiers and modules, you must now document the module.
 
 ```js
 /**
@@ -24,3 +24,5 @@ exports default function something () {
   return 'yeah?'
 }
 ```
+
+3\. This file will now appear in jsdoc2md output.
