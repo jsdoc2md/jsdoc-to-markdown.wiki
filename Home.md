@@ -13,5 +13,5 @@ Welcome to the jsdoc-to-markdown wiki!
 
 * Why am I getting errors?
 
-  As a general rule, if it works in jsdoc it will work in jsdoc2md. Test your source with `jsdoc -X my-code.js` - if it fails, then try jsdoc2md again once you've fixed the jsdoc issue.
+  As a general rule, if it works in [jsdoc](https://github.com/jsdoc3/jsdoc) it will work in jsdoc2md. Test your source with `jsdoc -X my-code.js` - if that fails it will fail in jsdoc2md too.
 
