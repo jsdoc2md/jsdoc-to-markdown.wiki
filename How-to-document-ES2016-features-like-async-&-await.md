@@ -24,5 +24,5 @@ You will need these modules:
 
 3\. Run jsdoc2md like this: (use `--conf` for jsdoc2md@<v2)
 ```sh
-$ jsdoc2md --configure jsdoc.json lib/your-code.js
+$ jsdoc2md --config jsdoc.json lib/your-code.js
 ```
