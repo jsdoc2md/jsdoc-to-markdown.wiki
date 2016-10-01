@@ -3,6 +3,7 @@ Welcome to the jsdoc-to-markdown wiki!
 ## How to
 
 1. [Document a ES2015 module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-ES2015-module)
+1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module)
 1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features-like-async-&-await)
 1. [Create docs for Bitbucket](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-create-docs-for-Bitbucket)
 1. [Use with npm run](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-npm-run)
