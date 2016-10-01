@@ -8,7 +8,7 @@ You will need these modules:
 1\. Install them:
 
 ```sh
-`$ npm i jsdoc-babel babel-preset-es2015 babel-plugin-transform-async-to-generator`
+`$ npm i jsdoc-babel babel-preset-es2015 babel-plugin-transform-async-to-generator --save-dev`
 ```
 
 2\. Create this jsdoc config file:
