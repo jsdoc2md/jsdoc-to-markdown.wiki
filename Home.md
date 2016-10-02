@@ -10,6 +10,7 @@ Welcome to the jsdoc-to-markdown wiki!
 1. [Use with npm run](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-npm-run)
 1. [Use with Gulp](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-gulp)
 1. [Use with grunt](https://github.com/jsdoc2md/grunt-jsdoc-to-markdown)
+1. [Create one output file per class](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-create-one-output-file-per-class)
 
 ## FAQ
 
