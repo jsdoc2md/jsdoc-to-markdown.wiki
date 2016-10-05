@@ -1,0 +1,21 @@
+The default template contains a single call to the  [main](https://github.com/jsdoc2md/dmd/blob/master/partials/main.hbs) partial:
+```hbs
+\{{>main}}
+```
+
+This partial outputs all documentation and an index (if there are enough items). You can customise the output by supplying your own template. For example, you could write a template like this:
+```hbs
+# A Module
+This is the readme for a module.
+
+## Install
+Install it using the power of thought. While body-popping.
+
+# API Documentation
+\{{>main}}
+```
+
+and employ it like this:
+```
+$ cat your-docs.json | dmd --template readme-template.hbs
+```

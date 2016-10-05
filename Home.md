@@ -11,6 +11,19 @@ Welcome to the jsdoc-to-markdown wiki!
 1. [Use with Gulp](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-gulp)
 1. [Use with grunt](https://github.com/jsdoc2md/grunt-jsdoc-to-markdown)
 1. [Create one output file per class](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-create-one-output-file-per-class)
+1. List all namepaths
+
+
+## Tag Conventions
+
+1. Set a typicalname
+1. Todo list (@todo and @done)
+1. Promises (@fulfil and @reject)
+
+## Customising output
+
+1. Specify a custom template (--template)
+1. Create a plugin 
 
 ## FAQ
 
