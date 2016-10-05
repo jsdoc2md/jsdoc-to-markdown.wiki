@@ -1,29 +1,34 @@
-Welcome to the jsdoc-to-markdown wiki!
+## Tutorials
 
-## How to
+### Fundamentals
 
 1. [Document a ES2015 module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-ES2015-module)
 1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module)
 1. [Document a AMD module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-AMD-module)
 1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features-like-async-&-await)
+1. List all namepaths
+
+### Output templates
+
 1. [Create docs for Bitbucket](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-create-docs-for-Bitbucket)
+1. Specify a custom template (--template)
+1. Create a plugin
+
+### Task runners
+
 1. [Use with npm run](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-npm-run)
 1. [Use with Gulp](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-gulp)
 1. [Use with grunt](https://github.com/jsdoc2md/grunt-jsdoc-to-markdown)
-1. [Create one output file per class](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-create-one-output-file-per-class)
-1. List all namepaths
 
+### Scripting
+
+1. [Create one output file per class](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-create-one-output-file-per-class)
 
 ## Tag Conventions
 
 1. Set a typicalname
 1. Todo list (@todo and @done)
 1. Promises (@fulfil and @reject)
-
-## Customising output
-
-1. Specify a custom template (--template)
-1. Create a plugin 
 
 ## FAQ
 
