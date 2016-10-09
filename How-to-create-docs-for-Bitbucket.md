@@ -1,1 +1,0 @@
-See [dmd-bitbucket](https://github.com/jsdoc2md/dmd-bitbucket) and the [demo output](https://bitbucket.org/75lb/dmd-bitbucket-demo).
