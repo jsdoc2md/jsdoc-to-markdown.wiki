@@ -2,16 +2,16 @@
 
 ### Fundamentals
 
-1. [How jsdoc2md works](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-jsdoc2md-works).
+1. [How jsdoc2md works](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-jsdoc2md-works)
 1. [Document a ES2015 module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-ES2015-module)
 1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module)
 1. [Document a AMD module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-AMD-module)
 1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features-like-async-&-await)
 1. [Listing namepaths](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Listing-namepaths)
 
-### Output templates
+### Customising output
 
-1. Overview.
+1. [Overview and simple example: create a project README.md](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-README)
 1. Specify a custom template (--template)
 1. Create a plugin
 1. [Existing plugin list](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Plugin-list)
