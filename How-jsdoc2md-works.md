@@ -1,4 +1,4 @@
-This is how the main use case (render documentation) works:
+This is the main use case (render documentation) sequence:
 
 1. User runs `jsdoc2md example.js`.
 3. [jsdoc-api](https://github.com/jsdoc2md/jsdoc-api) is used to obtain the raw jsdoc data for the input source code provided.
