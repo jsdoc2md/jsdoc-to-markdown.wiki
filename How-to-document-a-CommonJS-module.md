@@ -62,31 +62,6 @@ module.exports = function add (a, b) {
 
 ## Tips
 
-### Namepaths
-
-1\. If you're not sure what the [**namepath**](http://usejsdoc.org/about-namepaths.html) for a given identifier is, run `jsdoc2md --namepaths` against your code for a full list:
-
-```
-$ jsdoc2md example.js --namepaths
-{
-  "module": [
-    "module:add-two-values"
-  ],
-  "class": [],
-  "constructor": [],
-  "mixin": [],
-  "member": [],
-  "namespace": [],
-  "constant": [],
-  "function": [
-    "module:add-two-values"
-  ],
-  "event": [],
-  "typedef": [],
-  "external": []
-}
-```
-
 ### Exporting variables
 
 1\. Say your module exports variable, class or function identifiers:
