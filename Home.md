@@ -6,7 +6,6 @@
 1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module)
 1. [Document a AMD module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-AMD-module)
 1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features-like-async-&-await)
-1. List all namepaths
 
 ### Output templates
 
@@ -26,7 +25,7 @@
 
 ## Tag Conventions
 
-1. Set a typicalname
+1. Give your module, class or namespace a [typicalname](The-@typicalname-tag.md).
 1. Todo list (@todo and @done)
 1. Promises (@fulfil and @reject)
 
