@@ -1,4 +1,3 @@
-## As an `npm run` task
 This is the most lightweight way to add the task - no additional task-running software required. First:
 ```sh
 $ npm install jsdoc-to-markdown --save-dev
@@ -17,10 +16,3 @@ Now, project documentation is generated like so:
 ```sh
 $ npm run docs
 ```
-
-## As a grunt task
-See [grunt-jsdoc-to-markdown](https://github.com/jsdoc2md/grunt-jsdoc-to-markdown).
-
-## As a gulp task
-See [here](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-use-with-gulp).
-

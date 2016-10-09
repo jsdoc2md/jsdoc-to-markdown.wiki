@@ -12,7 +12,7 @@
 ### Customising output
 
 1. [Simple example: create a project README.md](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-README-template)
-1. Create a plugin
+1. [Create a plugin](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-plugin)
 1. [Existing plugin list](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Plugin-list)
 
 ### Task runners
@@ -27,7 +27,7 @@
 
 ## Tag Conventions
 
-1. Give your module, class or namespace a [typicalname](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/The-@typicalname-tag).
+1. [Give your module, class or namespace a typicalname](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/The-@typicalname-tag).
 1. Todo list (@todo and @done)
 1. Promises (@fulfil and @reject)
 

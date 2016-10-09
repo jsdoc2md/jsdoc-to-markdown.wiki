@@ -26,28 +26,28 @@ exports.generatedDate = function(){
 Create a duplicate of the [main](https://github.com/jsdoc2md/dmd/blob/master/partials/main.hbs) partial (typically in the project you are documenting) containing your new footer:
 
 ```hbs
-\{{>main-index~}}
-\{{>all-docs~}}
+{{>main-index~}}
+{{>all-docs~}}
 
-**documentation generated on \{{generatedDate}}**
+**documentation generated on {{generatedDate}}**
 ```
 
-*the file basename of a partial is significant - if you wish to override `main` (invoked by `\{{>main}}`) then the filename of your partial must be `main.hbs`.*
+*the file basename of a partial is significant - if you wish to override `main` (invoked by `{{>main}}`) then the filename of your partial must be `main.hbs`.*
 
 ### Employ
-To use the overrides, pass their file names as options to dmd (or [jsdoc-to-markdown](https://github.com/jsdoc2md/jsdoc-to-markdown) if you're using that):
+To use the overrides, pass their filenames as options to jsdoc2md:
 ```
-$ cat your-parsed-docs.json | dmd --partial custom/main.hbs --helper custom/generatedDate.js
+$ jsdoc2md --partial main.hbs --helper generatedDate.js --files example.js
 ```
 
 If you have multiple overrides, the syntax is
 ```
-$ cat your-parsed-docs.json | dmd --partial override1.hbs override2.hbs
+$ jsdoc2md --partial override1.hbs override2.hbs --files example.js
 ```
 
 Globbing also works:
 ```
-$ cat your-parsed-docs.json | dmd --partial overrides/*.hbs
+$ jsdoc2md --partial overrides/*.hbs --files example.js
 ```
 
 ### Create a plugin
@@ -57,5 +57,5 @@ Once you have your plugin, install it where required as a dev-dependency. Then s
 ```
 $ cd my-project
 $ npm install dmd-plugin-example --save-dev
-$ jsdoc2md lib/my-module.js --plugin dmd-plugin-example
+$ jsdoc2md --plugin dmd-plugin-example --files lib/my-module.js
 ```
