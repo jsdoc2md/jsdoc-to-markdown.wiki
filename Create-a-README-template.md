@@ -1,4 +1,4 @@
-jsdoc2md currently uses [handlebars](http://handlebarsjs.com/) to generate the output, the partials and helpers involved in creating the output are managed by the [dmd](https://github.com/jsdoc2md/dmd) project.
+jsdoc2md currently uses [handlebars](http://handlebarsjs.com/) to generate the output. The partials and helpers involved in creating the output are managed by the [dmd](https://github.com/jsdoc2md/dmd) project.
 
 The default template content is simply `'{{>main}}'`, which renders the output of [this handlebars partial](https://github.com/jsdoc2md/dmd/blob/master/partials/main.hbs). So, a README template could be created by dropping `{{>main}}` into your standard README structure. Step by step tutorial:
 
@@ -41,8 +41,6 @@ $ jsdoc2md --template README.hbs --files example.js
 
 
 4\. Output:
-
-* * *
 
 [![view on npm](http://img.shields.io/npm/v/example.svg)](https://www.npmjs.org/package/example)
 
