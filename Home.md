@@ -28,8 +28,9 @@
 ## Tag Conventions
 
 1. [Give your module, class or namespace a typicalname](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/The-@typicalname-tag).
-1. Todo list (@todo and @done)
 1. Promises (@fulfil and @reject)
+1. Todo list (@todo and @done)
+1. Linking to external resources (using @external and @see)
 
 ## FAQ
 
