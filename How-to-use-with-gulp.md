@@ -14,3 +14,15 @@ gulp.task('docs', function () {
     .then(output => fs.writeFileSync('docs/api.md', output))
 })
 ```
+
+3\. Or, the synchronous equivalent (node v0.12.0 and over):
+
+```js
+gulp.task('docs', function () {
+  const fs = require('fs')
+  const jsdoc2md = require('jsdoc-to-markdown')
+
+  const output = jsdoc2md.renderSync({ files: 'lib/*.js' })
+  fs.writeFileSync('docs/api.md', output)
+})
+```
