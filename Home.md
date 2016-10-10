@@ -6,7 +6,7 @@
 1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module)
 1. [Document a ES2015 module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-ES2015-module)
 1. [Document a AMD module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-AMD-module)
-1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features-like-async-&-await)
+1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features)
 1. [Listing namepaths](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Listing-namepaths)
 
 ### Customising output
