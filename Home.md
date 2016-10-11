@@ -13,6 +13,13 @@
 ### Format options
 
 1. [`@param` list formats - table and list.](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Param-list-format-options)
+1. `@property` list formats - table and list.
+1. Member index formats
+1. Module index formats
+1. Global index formats
+1. Output standard markdown (rather than Github-flavoured)
+1. Initial heading depth
+1. Default `@example` language
 
 ### Customising output
 
