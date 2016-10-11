@@ -37,7 +37,7 @@ These examples all generate custom README files, passing a handlebars template t
 
 ## In the wild
 
-Feel free to add your own.
+Feel free to send me a link to your docs.
 
 * [EmergingTechnologyAdvisors/node-serialport](https://github.com/EmergingTechnologyAdvisors/node-serialport)
 * [apache/cordova-plugin-camera](https://github.com/apache/cordova-plugin-camera) (customised)
