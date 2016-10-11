@@ -10,6 +10,10 @@
 1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features)
 1. [Listing namepaths](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Listing-namepaths)
 
+### Format options
+
+1. [`@param` list formats - table and list.](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Param-list-format-options)
+
 ### Customising output
 
 1. [Simple example: create a project README.md](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-README-template)
