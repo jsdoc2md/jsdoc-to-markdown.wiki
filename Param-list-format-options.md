@@ -1,4 +1,4 @@
-1\. Sometimes, the default `@param` list can look too crowded and squashed.
+1\. Sometimes, the default `@param` list format (`table`) can look too crowded and squashed:
 
 -
 
