@@ -3,7 +3,9 @@
 ### Fundamentals
 
 1. [Some real world examples](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Exemplary-APIs)
-1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module)
+1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module-(module.exports))
+  1. [Using `module exports`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module-(module.exports))
+  1. [Using `exports`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module-(exports))
 1. Document a ES2015 module
     1. [Single default export](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-ES2015-module)
     1. [Multiple named exports](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-an-ES2015-module-(multiple-named-exports))
