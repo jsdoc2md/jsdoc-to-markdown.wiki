@@ -22,7 +22,7 @@ You will need these modules:
 }
 ```
 
-3\. Run jsdoc2md@**v2** like this: (use `--conf` for jsdoc2md@**v1**)
+3\. Run jsdoc2md like this: (use `--conf` for jsdoc2md@^1)
 ```sh
 $ jsdoc2md --configure jsdoc.json lib/your-code.js
 ```
