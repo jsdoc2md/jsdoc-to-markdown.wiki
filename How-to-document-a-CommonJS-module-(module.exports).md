@@ -47,6 +47,16 @@ module.exports = add
 
 4\. This file will now appear in jsdoc2md output. Without the `@module` tag it will not appear.
 
+## add-two-values
+A module for adding two values.
+
+### add() ⏏
+Add two values.
+
+**Kind**: Exported function  
+
+-
+
 ## What not to do
 
 1\. Never document `module.exports` directly. It doesn't work.  So, avoid this:
