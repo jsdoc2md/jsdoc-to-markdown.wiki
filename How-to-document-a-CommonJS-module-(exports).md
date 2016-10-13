@@ -21,8 +21,6 @@ exports.two = two
 
 2\. As the two inner declarations have documentation, they are shown in the output (not the `exports` expressions, as they are not documented):
 
-* * *
-
 ## example
 
 * [example](#module_example)
@@ -36,7 +34,8 @@ exports.two = two
 A method
 
 **Kind**: inner method of <code>[example](#module_example)</code>
-* * *
+
+-
 
 3\. To correctly represent those inner declarations as the exported values, we need to set `@alias` tags:
 
@@ -61,7 +60,7 @@ exports.one = one
 exports.two = two
 ```
 
-4\. Using the `@static` tag also works, and looks cleaner:
+4\. Using the `@static` tag has the exact same effect, and looks cleaner:
 
 ```js
 /**
@@ -86,9 +85,6 @@ exports.two = two
 
 5\. Now the output looks more realistic:
 
-* * *
-<a name="module_example"></a>
-
 ## example
 
 * [example](#module_example)
@@ -103,5 +99,3 @@ exports.two = two
 
 ### example.two : <code>number</code>
 **Kind**: static property of <code>[example](#module_example)</code>
-* * *
-
