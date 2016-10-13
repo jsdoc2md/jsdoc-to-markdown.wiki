@@ -1,3 +1,5 @@
+# Using `module.exports`
+
 1\. Say you have a CommonJS module you'd like to document.
 
 ```js
@@ -60,9 +62,7 @@ module.exports = function add (a, b) {
 }
 ```
 
-## Tips
-
-### Exporting variables
+# Using `exports`
 
 1\. Say your module exports variable, class or function identifiers:
 
