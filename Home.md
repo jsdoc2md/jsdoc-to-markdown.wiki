@@ -2,10 +2,11 @@
 
 ### Fundamentals
 
-1. [How jsdoc2md works](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-jsdoc2md-works)
 1. [Some real world examples](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Exemplary-APIs)
 1. [Document a CommonJS module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-CommonJS-module)
-1. [Document a ES2015 module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-ES2015-module)
+1. Document a ES2015 module
+    1. [Single default export](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-ES2015-module)
+    1. [Multiple named exports](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-an-ES2015-module-(multiple-named-exports))
 1. [Document a AMD module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-AMD-module)
 1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features)
 1. [Listing namepaths](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Listing-namepaths)
@@ -45,6 +46,10 @@
 1. Linking to external resources (using @external and @see)
 1. @chainable
 1. Custom tags
+
+## Internals
+
+1. [How jsdoc2md works](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-jsdoc2md-works)
 
 ## FAQ
 
