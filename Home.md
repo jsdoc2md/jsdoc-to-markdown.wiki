@@ -17,7 +17,7 @@
 
 1. [Give your module, class or namespace a @typicalname](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/The-@typicalname-tag).
 1. [Promises (@fulfil and @reject)](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Promises)
-1. Todo lists (@todo and @done)
+1. [Todo lists (@todo and @done)](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Todo-lists)
 1. Linking to external resources (using @external and @see)
 1. @chainable
 1. Custom tags
