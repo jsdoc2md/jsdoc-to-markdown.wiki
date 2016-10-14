@@ -69,6 +69,8 @@ Favourite food.
 
 **Kind**: instance property of <code>[Animal](#Animal)</code>  
 
+-
+
 4\. The second output file, **Habitat.md**: 
 
 ## Habitat
