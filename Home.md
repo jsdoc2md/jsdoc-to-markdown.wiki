@@ -13,6 +13,15 @@
 1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features)
 1. [Listing namepaths](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Listing-namepaths)
 
+### Tag Conventions
+
+1. [Give your module, class or namespace a @typicalname](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/The-@typicalname-tag).
+1. [Promises (@fulfil and @reject)](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Promises)
+1. Todo lists (@todo and @done)
+1. Linking to external resources (using @external and @see)
+1. @chainable
+1. Custom tags
+
 ### Format options
 
 1. [`@param` list formats - table and list.](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Param-list-format-options)
@@ -40,16 +49,7 @@
 
 1. [Create one output file per class](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-create-one-output-file-per-class)
 
-## Tag Conventions
-
-1. [Give your module, class or namespace a @typicalname](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/The-@typicalname-tag).
-1. [Promises (@fulfil and @reject)](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Promises)
-1. Todo lists (@todo and @done)
-1. Linking to external resources (using @external and @see)
-1. @chainable
-1. Custom tags
-
-## Internals
+### Internals
 
 1. [How jsdoc2md works](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-jsdoc2md-works)
 
