@@ -4,7 +4,7 @@ You can use custom tags in Jsdoc2md, for example `@bread`, `@milk`, `@fulfil`, `
 
 ```js
 /**
- * Returns something.
+ * Returns a promise for something.
  *
  * @returns {Promise}
  * @fulfil {string} - The data you wanted.
@@ -19,7 +19,7 @@ function getSomething () {}
 2\. Produces output like this:
 
 ## getSomething() ⇒ <code>Promise</code>
-Returns something.
+Returns a promise for something.
 
 **Kind**: global function  
 **Fulfil**: <code>string</code> - The data you wanted.  
