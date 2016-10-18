@@ -36,6 +36,8 @@
 ### Customising output
 
 1. [Simple example: create a project README.md](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-README-template)
+1. Skip the module header
+1. Cherry-picking which identifiers appear in output
 1. [Create a plugin](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-plugin)
 1. [Existing plugin list](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Plugin-list)
 
