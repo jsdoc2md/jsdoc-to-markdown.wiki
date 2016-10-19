@@ -12,9 +12,6 @@ gulp.task('docs', function () {
 
   return jsdoc2md.render({ files: 'lib/*.js' })
     .then(output => fs.writeFile('api.md', output))
-    .catch(err => {
-      console.error(err.stack)
-    })
 })
 ```
 
