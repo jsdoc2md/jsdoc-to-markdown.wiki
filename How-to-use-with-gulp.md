@@ -23,6 +23,6 @@ gulp.task('docs', function () {
   const jsdoc2md = require('jsdoc-to-markdown')
 
   const output = jsdoc2md.renderSync({ files: 'lib/*.js' })
-  fs.writeFileSync('docs/api.md', output)
+  fs.writeFileSync('api.md', output)
 })
 ```
