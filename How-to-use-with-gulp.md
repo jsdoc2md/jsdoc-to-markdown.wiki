@@ -1,4 +1,4 @@
-1\. Install jsdoc2md in your project. For the async example below, I'm also using [fs-then-native](https://github.com/75lb/fs-then-native).
+1\. Install jsdoc2md in your project. For the async example below I'm also using [fs-then-native](https://github.com/75lb/fs-then-native).
 ```
 $ npm i jsdoc-to-markdown fs-then-native --save-dev
 ```
