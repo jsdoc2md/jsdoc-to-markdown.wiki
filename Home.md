@@ -53,13 +53,3 @@
 ### Internals
 
 1. [How jsdoc2md works](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-jsdoc2md-works)
-
-## FAQ
-
-* Why am I getting errors?
-
-  As a general rule, if it works in [jsdoc](https://github.com/jsdoc3/jsdoc) it will work in jsdoc2md. Test your source with `jsdoc -X my-code.js` - if that fails it will fail in jsdoc2md too.
-
-* I still have questions...
-
-  Post your question in the [jsdoc2md chat room](https://gitter.im/jsdoc2md/jsdoc2md), i'll get back to you as soon as I can!
