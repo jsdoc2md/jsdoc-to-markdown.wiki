@@ -35,7 +35,8 @@
 
 ### Customising output
 
-1. [Simple example: create a project README.md](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-README-template)
+1. [`--template` example: create a project README.md](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-README-template)
+1. [`--partial` example: tweak the output with a custom partial](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-custom-partial)
 1. [Cherry-picking which documentation appears in output](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Cherry-picking-which-documentation-appears-in-output)
 1. [Create a plugin](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-plugin)
 1. [Existing plugin list](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Plugin-list)
