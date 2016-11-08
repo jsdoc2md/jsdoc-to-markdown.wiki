@@ -26,7 +26,10 @@ class Habitat {
 }
 ```
 
-2\. This example script will generate one output file per documented class found in the input (see the [jsdoc2md API docs](https://github.com/jsdoc2md/jsdoc-to-markdown/blob/master/docs/API.md) for more details on the `getTemplateDataSync` and `renderSync` methods).
+2\. This example script will generate one output file per documented class found in the input. See also: 
+
+* [jsdoc2md API docs](https://github.com/jsdoc2md/jsdoc-to-markdown/blob/master/docs/API.md) for more details on the `getTemplateDataSync` and `renderSync` methods
+* [Cherry picking which documentation appears in output](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Cherry-picking-which-documentation-appears-in-output) for info on the `{{#class}}` helper used .
 
 ```js
 'use strict'
