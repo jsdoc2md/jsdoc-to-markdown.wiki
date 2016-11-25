@@ -13,7 +13,7 @@
 * `{{#enum}}` - Picks a single enum
 * `{{#identifier}}` - Picks a single identifier
 
-2\. For example, createe this source code (in a file named 'example.js'): 
+2\. For example, create this source code (in a file named 'example.js'): 
 
 ```js
 /**
