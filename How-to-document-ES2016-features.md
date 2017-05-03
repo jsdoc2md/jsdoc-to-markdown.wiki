@@ -1,4 +1,4 @@
-You will need these modules:
+To document code using `async` and `await` you will need these modules:
 
 * https://github.com/ctumolosus/jsdoc-babel
 * http://babeljs.io/docs/plugins/preset-es2015/
