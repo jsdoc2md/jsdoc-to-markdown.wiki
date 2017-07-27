@@ -10,7 +10,7 @@
     1. [Single default export](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-an-ES2015-module-(single-default-export))
     1. [Multiple named exports](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-an-ES2015-module-(multiple-named-exports))
 1. [Document a AMD module](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-a-AMD-module)
-1. [Document ES2016 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2016-features)
+1. [Document ES2017 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2017-features)
 1. [Listing namepaths](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Listing-namepaths)
 
 ### Tag Conventions
