@@ -1,3 +1,5 @@
+***IMPORTANT: This page is only relevant if you use an old version of jsdoc2md. Beginning in jsdoc2md v4, ES2017 is supported natively.***
+
 To document code using `async` and `await` you will need these modules:
 
 * https://github.com/ctumolosus/jsdoc-babel
