@@ -64,19 +64,29 @@ This configuration:
 
 Add the following to the "scripts" section of your package.json
 
+Also see [Redundant Entries](#redundant-entries) below.
+
 **package.json**
 
 ```json
 {
   "scripts": {
-    "build:doc": "jsdoc2md --files 'src/**/*.ts' --configure jsdoc2md.json > README.md",
+    "build:doc": "jsdoc2md --files 'src/**/*.ts' --configure jsdoc2md.json > README.md"
   }
 }
 ```
 
 # Tips & Tricks
 
-## Prevent JSDoc comments dissappear
+## Redundant Entries
+
+I don't know the reason, but sometimes, every items are added to the documentation twice. In that case clearing cache using `--no-cache` option solves my problem.
+
+```
+"jsdoc2md --no-cache --files 'src/**/*.ts' --configure jsdoc2md.json > README.md"
+```
+
+## JSDoc Comments Disappear
 
 [Babel](https://babeljs.io/) and [TypeScript](https://www.typescriptlang.org/) removes some JSDoc comments during transpilation:
 
