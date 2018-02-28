@@ -57,6 +57,10 @@
 
 1. [How jsdoc2md works](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-jsdoc2md-works)
 
+### Tools
+
+1. [docnator](https://www.npmjs.com/package/docnator) CLI for generate jsdocs using jsdocs for gitbook
+
 ## Troubleshooting
 
 First, check the [troubleshooting page](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Troubleshooting). If still have questions, post your question in an issue or the [jsdoc2md chat room](https://gitter.im/jsdoc2md/jsdoc2md), i'll get back to you as soon as I can!
