@@ -50,41 +50,50 @@ const jsdocOptions = {
 
 # Using with TypeScript
 
-Using jsdoc-to-markdown with TypeScript is very similar to [[How to document TypeScript]], however it differs on a few points since you are not using an external configuration file. Couple of important points:
+Using jsdoc-to-markdown with TypeScript is very similar to [[How to document TypeScript]]. It is currently (11th of January 2019) not possible to use the API to document TypeScript (jsdoc-babel has issues properly parsing TypeScript which ends up throwing `JSDOC_ERROR: There are no input files to process`) directly so we need to apply some extra magic:
 
-1. You can use an external file if you really want, use `JSON.parse(fs.readFileSync('/path/to/file.json', 'utf8'))` as your options for `jsdoc2md.render()` / `jsdoc2md.renderSync()`
+1. The example below primarily uses ES5 `Import` statement but the equivalent `require()` statements are also included. If you want to use the `import` variants please rename your `gulpfile.js` to `gulpfile.babel.js` and to your `package.json` add: `"babel": {"presets": ["@babel/preset-env"]}`.
 
-2. Once you get to this point you can also decide to move your gulp to using babel as well so you can use ES5 `Import`. For that rename your `gulpfile.js` to `gulpfile.babel.js` and to your `package.json` add: `"babel": {"presets": ["@babel/preset-env"]}`
+2. To mirror a similar setup you need these packages:
 
-3. Please ensure your documentation works through the CLI as described in [[How to document TypeScript]] before adjusting your Gulp configuration.
+```sh
+npm install --save-dev typescript jsdoc-babel @babel/cli @babel/core @babel/preset-env @babel/preset-typescript jsdoc-babel jsdoc-to-markdown @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread common-tags
 
-4. If you cannot get your Gulp to document your TypeScript you can also opt for first compiling it back to JavaScript with the `--removeComments=false` option for the TypeScript Compiler!
+# substitute "npm install --save-dev" with "yarn add -D" when using yarn
+```
 
-Example usage for Gulp + TypeScript as follows, based on using `gulpfile.babel.js` as described above
+3. Example:
 
 ```js
-import * as fs from 'fs';
-import gulp from 'gulp';
-import jsdoc2md from 'jsdoc-to-markdown';
+import gulp from 'gulp'; // const gulp = require('gulp');
+import { exec } from 'child_process'; // const { exec } = require('child_process');
+import { oneLine } from 'common-tags'; // const { oneLine } = require('common-tags');
 
-const jsdocOptions = {
-    files: './src/*.ts',
-    template: fs.readFileSync('./docs/template.hbs', 'utf8'),
-    plugins: ['plugins/markdown', 'node_modules/jsdoc-babel'],
-    'example-lang': 'nginx',
-    noCache: true,
-    babel: {
-        extensions: ['.ts'],
-        ignore: ['**/*.(test|spec).ts', '**/*.js'],
-        presets: ['@babel/preset-env', '@babel/preset-typescript'],
-        plugins: ['@babel/proposal-class-properties', '@babel/proposal-object-rest-spread'],
-        babelrc: false
-    },
-};
-
-gulp.task('docs', (done) => {
-    const docs = jsdoc2md.renderSync(jsdocOptions);
-    fs.writeFileSync('./docs/index.md', docs);
-    return done();
+gulp.task('docs', () => {
+    const opts = {
+        template: './docs/template.hbs',
+        exampleLang: 'ts',
+        inputFiles: './src/*.ts',
+        configFile: './config/jsdoc2md.json',
+        outFile: './docs/index.md',
+    };
+    const docsCommand = oneLine`node ./node_modules/jsdoc-to-markdown/bin/cli.js
+        --files ${opts.inputFiles}
+        --template ${opts.template}
+        --example-lang ${opts.exampleLang}
+        --configure ${opts.configFile}
+        > ${opts.outFile}`;
+    return exec(docsCommand);
 });
 ```
+
+What does this task do?
+
+- We're importing `exec` from NodeJS. `exec` spawns a child process with whatever input we feed it, in this case we execute `./node_modules/jsdoc-to-markdown/bin/cli.js` with `node`
+- `We're importing `oneLine` from `common-tags` to make the command more human readable
+- To use this template you can copy it and modify the `opts` to your project
+  - Create a `jsdoc2md.json` file as described in [[How to document TypeScript]]
+  - set `inputFiles` to the path where your TypeScript files are
+  - set `template` to your `*.hbs` jsdoc2md template, if you have none remove it from the `docsCommand`
+  - set `exampleLang` to the language you want your `@example` tags to be shown as
+  - set `configFile` to the path to your `jsdoc2md.json` configuration file
