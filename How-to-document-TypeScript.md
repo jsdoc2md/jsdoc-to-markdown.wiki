@@ -1,44 +1,30 @@
 [Babel](https://babeljs.io/) started to support TypeScript from version 7.
 
-Since most modules are at pre-release stage as of this writing, I had to insert latest version numbers by hand. Update version numbers accordingly. After pre release stage, there would be no need to put version numbers.
+## 1. Install Required Modules
 
-## 1. Install Related Modules
+Run the following:
 
-Either run the following:
+```sh
+npm install -save-dev typescript jsdoc-babel @babel/cli @babel/core @babel/plugin-proposal-object-rest-spread @babel/preset-env @babel/preset-typescript jsdoc-babel jsdoc-to-markdown
 
+# substitute "npm install --save-dev" with "yarn add -D" when using yarn
 ```
-npm install -save-dev typescript jsdoc-babel@0.4.0-alpha.0 @babel/cli@7.0.0-beta.40 @babel/core@7.0.0-beta.40 @babel/plugin-proposal-class-properties@7.0.0-beta.40 @babel/plugin-proposal-object-rest-spread@7.0.0-beta.40 @babel/preset-env@7.0.0-beta.40 @babel/preset-typescript@7.0.0-beta.40 jsdoc-babel@0.4.0-alpha.0 jsdoc-to-markdown
-```
 
-or add `devDependencies` entries to your package.json and run npm install:
+Furthermore
 
-**package.json**
-
-```json
-{
-  "devDependencies": {
-    "@babel/cli": "^7.0.0-beta.40",
-    "@babel/core": "^7.0.0-beta.40",
-    "@babel/plugin-proposal-class-properties": "^7.0.0-beta.40",
-    "@babel/plugin-proposal-object-rest-spread": "^7.0.0-beta.40",
-    "@babel/preset-env": "^7.0.0-beta.40",
-    "@babel/preset-typescript": "^7.0.0-beta.40",
-    "jsdoc-babel": "^0.4.0-alpha.0",
-    "jsdoc-to-markdown": "^4.x"
-  }
-}
-```
+- If you use [Class Properties](https://babeljs.io/docs/en/babel-plugin-proposal-class-properties) (`Class SomethingOrOther`) you'll have to add: `npm install --save-dev @babel/plugin-proposal-class-properties`
+- If you use [Object Rest/Spread](https://babeljs.io/docs/en/next/babel-plugin-proposal-object-rest-spread.html) (`let { x, y, ...z } = { x: 1, y: 2, a: 3, b: 4 };`) you'll have to add `npm install --save-dev @babel/plugin-proposal-object-rest-spread`
 
 ## 2. Create jsdoc Configuration in Project Root
 
-Create `jsdoc2md.json` file in project root, and add the following. You can the file as you wish. In case you choose a different name, change it in `package.json` scripts too.
+Create `jsdoc2md.json` file in project root, and add the following. You can the file as you wish. In case you choose a different name, change it in `package.json` scripts too. If you did not install either of the aforementioned `plugin-proposal`s please exclude either or both of them from the `plugins` property!
 
 **jsdoc2md.json**
 
 ```json
 {
   "source": {
-    "includePattern": ".+\\.(j|t)s(doc|x)?$",
+    "includePattern": ".+\\.ts(doc|x)?$",
     "excludePattern": ".+\\.(test|spec).ts"
   },
   "plugins": [
@@ -49,7 +35,7 @@ Create `jsdoc2md.json` file in project root, and add the following. You can the 
     "extensions": ["ts", "tsx"],
     "ignore": ["**/*.(test|spec).ts"],
     "babelrc": false,
-    "presets": [["@babel/preset-env", { "targets": { "node": "current" } }], "@babel/typescript"],
+	"presets": [["@babel/preset-env", { "targets": { "node": true } }], "@babel/preset-typescript"],
     "plugins": ["@babel/proposal-class-properties", "@babel/proposal-object-rest-spread"]
   }
 }
@@ -57,34 +43,33 @@ Create `jsdoc2md.json` file in project root, and add the following. You can the 
 
 This configuration:
 
-* Excludes `your-file.test.ts` and `your-file.spec.ts` files from compilation and documentation.
-* Using [@babel/preset-env](https://github.com/babel/babel/tree/master/packages/babel-preset-env), targets current node version for conversion. (You can change and test it according to your needs)
+* Excludes `your-file.test.ts`, `your-file.spec.ts` and `your-file.js` files from compilation and documentation.
+* Includes `your-file.ts`, `your-file.tsdoc` and `your-file.tsx`
+* Using [@babel/preset-env](https://babeljs.io/docs/en/next/babel-preset-env), targets current node version for conversion. (You can change and test it according to your needs) => See the [preset-env documentation](https://babeljs.io/docs/en/next/babel-preset-env#targets)
+* Using [@babel/preset-typescript](https://babeljs.io/docs/en/babel-preset-typescript) gives babel the capability to parse TypeScript
 
 ## 3. Setup Build Task
 
 Add the following to the "scripts" section of your package.json
 
-Also see [Redundant Entries](#redundant-entries) below.
+Please note:
+
+* In case some or every item gets added multiple times add `--no-cache` to the script
+* Substitute `./path/to/typescript/files/*.ts` with a proper path to the TypeScript files you want to document, for example `./src/*.ts`
+* Substitute `./path/to/output/file.md` with the proper path where you want to output the result, for example `./docs/index.md`
+* If you use a [handlebars template](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Create-a-README-template) include it with `--template ./path/to/template.hbs`, for example `./docs/template.hbs`
 
 **package.json**
 
 ```json
 {
   "scripts": {
-    "build:doc": "jsdoc2md --files 'src/**/*.ts' --configure jsdoc2md.json > README.md"
+    "build:doc": "jsdoc2md --files ./path/to/typescript/files/*.ts --configure ./jsdoc2md.json > ./path/to/output/file.md"
   }
 }
 ```
 
 # Tips & Tricks
-
-## Redundant Entries
-
-I don't know the reason, but sometimes, every items are added to the documentation twice. In that case clearing cache using `--no-cache` option solves my problem.
-
-```
-"jsdoc2md --no-cache --files 'src/**/*.ts' --configure jsdoc2md.json > README.md"
-```
 
 ## JSDoc Comments Disappear
 
@@ -93,7 +78,7 @@ I don't know the reason, but sometimes, every items are added to the documentati
 * babel/babel#6898: [transform-flow-strip-types removes all jsdoc comments](https://github.com/babel/babel/issues/6898)
 * babel/babel#5512: [Babel very strange move comments](https://github.com/babel/babel/issues/5512)
 
-Not so elegant, but I add a stub code below removed comments. For example
+There is a hacky fix for this by adding a STUB code as seen below:
 
 ```ts
 let STUB = 1;
@@ -110,51 +95,5 @@ export type Config = {
   name: string;
   color: string;
 };
-```
-
-## Using Template and Adding Table of Contents
-
-As a preference, I use a template and add table of contents to my `README.md`. Below are necessary configuration and files:
-
-
-Install [doctoc](https://github.com/thlorenz/doctoc)
-
-```
-npm install -save-dev doctoc
-```
-
-**package.json**
-
-```json
-{
-  "scripts": {
-    "build:doc": "jsdoc2md --files 'src/**/*.ts' --configure jsdoc2md.json --template README.hbs > README.md && doctoc README.md"
-  }
-}
-```
-
-**README.hbs**
-
-```md
-<!-- DO NOT EDIT README.md (It will be overridden by README.hbs) -->
-
-# name
-
-One line description.
-
-<!-- START doctoc -->
-<!-- END doctoc -->
-
-# Description
-
-More detailed description
-
-# Synopsis
-
-Code samples
-
-# API
-{{>main~}}
-
 ```
 
