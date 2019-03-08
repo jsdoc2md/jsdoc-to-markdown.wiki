@@ -5,7 +5,7 @@
 Run the following:
 
 ```sh
-npm install -save-dev typescript jsdoc-babel @babel/cli @babel/core @babel/preset-env @babel/preset-typescript jsdoc-babel jsdoc-to-markdown
+npm install --save-dev typescript jsdoc-babel @babel/cli @babel/core @babel/preset-env @babel/preset-typescript jsdoc-to-markdown
 
 # substitute "npm install --save-dev" with "yarn add -D" when using yarn
 ```
