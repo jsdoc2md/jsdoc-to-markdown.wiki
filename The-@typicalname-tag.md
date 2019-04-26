@@ -1,6 +1,6 @@
 1\. Say you wrote Underscore.
 
-```
+```js
 /**
  * @module underscore
  */
