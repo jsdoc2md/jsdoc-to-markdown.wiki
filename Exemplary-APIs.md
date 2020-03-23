@@ -12,7 +12,7 @@ These examples all generate custom README files, passing a handlebars template t
     <tr>
       <td><a href="https://github.com/75lb/handbrake-js">handbrake-js</a></td>
       <td>
-        <p>A module exposing two methods and an inner class. Demonstrates documenting events, linked types and use of <code>@external</code> combined with <code>@see</code>.The API docs are inserted into <a href="https://github.com/75lb/handbrake-js/tree/master/jsdoc2md">this README template</a> by this command: <br>
+        <p>A module exposing two methods and an inner class. Demonstrates documenting events, linked types and use of <code>@external</code> combined with <code>@see</code>.The API docs are inserted into <a href="https://github.com/75lb/handbrake-js/blob/master/README.hbs">this README template</a> by this command: <br>
         <code>$ jsdoc2md --template jsdoc2md/README.hbs lib/*.js</code></p>
       </td>
     </tr>
