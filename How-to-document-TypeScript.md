@@ -17,7 +17,7 @@ Furthermore
 
 ## 2. Create jsdoc Configuration in Project Root
 
-Create `jsdoc2md.json` file in project root, and add the following. You can the file as you wish. In case you choose a different name, change it in `package.json` scripts too. If you did not install either of the aforementioned `plugin-proposal`s please exclude either or both of them from the `plugins` property!
+Create the `jsdoc2md.json` file in your project root (right next to `package.json`), and add the following. You can name the file as you wish. In case you choose a different name, change it in `package.json` scripts too. If you did not install either of the beforementioned `plugin-proposal`s please exclude either or both of them from the `plugins` property!
 
 **jsdoc2md.json**
 
