@@ -13,6 +13,7 @@
 1. [Document ES2017 features like `async` and `await`](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-ES2017-features)
 1. [Document TypeScript](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/How-to-document-TypeScript)
 1. [Listing namepaths](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Listing-namepaths)
+1. [Documenting .mjs, .jsx or files with any other extension](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Documenting-.mjs,-.jsx-or-files-with-any-other-extension)
 
 ### Tag Conventions
 
