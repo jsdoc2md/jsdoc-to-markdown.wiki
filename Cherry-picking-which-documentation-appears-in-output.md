@@ -1,4 +1,4 @@
-1\. If you're writing a custom output template (for use with `--template`) it's possible to pick and choose exactly which class/function/module/etc identifiers appear in the output. To achieve this there are several [block helpers](http://handlebarsjs.com/block_helpers.html) you can use, the "selector helpers":
+1\. If you're writing a custom output template (for use with `--template`) it's possible to pick and choose exactly which class/function/module/etc identifiers appear in the output. To achieve this there are several [block helpers](https://handlebarsjs.com/guide/block-helpers.html) you can use, the "selector helpers":
 
 * `{{#globals}}` - Iterates over each identifier in global scope
 * `{{#modules}}` - Iterates over each module
