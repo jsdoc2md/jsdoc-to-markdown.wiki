@@ -37,7 +37,7 @@ import { promises as fs } from 'node:fs'
 import path from 'path'
 
 /* input and output paths */
-const inputFile = process.argv[2] || 'src/example.js'
+const inputFile = 'example.js'
 
 /* get template data */
 const templateData = await jsdoc2md.getTemplateData({ files: inputFile })
