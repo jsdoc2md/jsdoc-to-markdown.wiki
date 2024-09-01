@@ -32,30 +32,25 @@ class Habitat {
 * [Cherry picking which documentation appears in output](https://github.com/jsdoc2md/jsdoc-to-markdown/wiki/Cherry-picking-which-documentation-appears-in-output) for info on the `{{#class}}` helper used .
 
 ```js
-'use strict'
-const jsdoc2md = require('jsdoc-to-markdown')
-const fs = require('fs')
-const path = require('path')
+import jsdoc2md from 'jsdoc-to-markdown'
+import { promises as fs } from 'node:fs'
+import path from 'path'
 
 /* input and output paths */
-const inputFile = 'example.js'
-const outputDir = __dirname
+const inputFile = process.argv[2] || 'src/example.js'
 
 /* get template data */
-const templateData = jsdoc2md.getTemplateDataSync({ files: inputFile })
+const templateData = await jsdoc2md.getTemplateData({ files: inputFile })
 
 /* reduce templateData to an array of class names */
-const classNames = templateData.reduce((classNames, identifier) => {
-  if (identifier.kind === 'class') classNames.push(identifier.name)
-  return classNames
-}, [])
+const classNames = templateData.filter(i => i.kind === 'class').map(i => i.name)
 
 /* create a documentation file for each class */
 for (const className of classNames) {
   const template = `{{#class name="${className}"}}{{>docs}}{{/class}}`
   console.log(`rendering ${className}, template: ${template}`)
-  const output = jsdoc2md.renderSync({ data: templateData, template: template })
-  fs.writeFileSync(path.resolve(outputDir, `${className}.md`), output)
+  const output = await jsdoc2md.render({ data: templateData, template: template })
+  await fs.writeFile(path.resolve(`${className}.md`), output)
 }
 ```
 
