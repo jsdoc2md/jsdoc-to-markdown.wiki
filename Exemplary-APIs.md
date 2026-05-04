@@ -50,6 +50,6 @@ Feel free to send me a link to your docs.
 * [alexmingoia/koa-router](https://github.com/alexmingoia/koa-router)
 * [IjzerenHein/famous-map](https://github.com/IjzerenHein/famous-map)
 * [devicehive/devicehive-javascript](https://github.com/devicehive/devicehive-javascript)
-* [dc-js/dc.js](https://github.com/dc-js/dc.js/blob/develop/web/docs/api-latest.md) (massive)
+* [dc-js/dc.js](https://github.com/dc-js/dc.js/blob/develop/docs/api-latest.md) (massive)
 * [alexindigo/multibundle-mapper](https://github.com/alexindigo/multibundle-mapper) (use of `--private`)
 * [AndyOGo/gulp-pilot](https://github.com/AndyOGo/gulp-pilot) (uses `@example` captions and custom tags)
